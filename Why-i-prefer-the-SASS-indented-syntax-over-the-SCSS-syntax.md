@@ -39,7 +39,7 @@ Here are two code snippets that are identical (precompiled), one is written in S
 SCSS:
 ```
 .div-name {
-  @extend .main-button-styles;
+  @extend %main-button-styles;
   @include font-size-l();
   
   .nested-element {
@@ -55,8 +55,8 @@ SCSS:
 SASS
 ```
 .div-name
-  +font-size-l
   =main-button-styles
+  +font-size-l
   
   .nested-element
     line-height: 1.2
