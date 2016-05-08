@@ -1,6 +1,6 @@
 # Why i prefer the SASS indented syntax over the SCSS syntax
 
-At almost every company i have worked for, there has always been a discussion about which SASS syntax to use. The older SASS syntax that is based on indentation, or the newer SCSS syntax, that is compatible with plain CSS. Both methods have their pro’s and cons and a lot of it is based on personal preference. Here are my reasons why I think SASS is a better choice than SCSS:
+At almost every company i worked for, there has been a discussion about which SASS syntax to use. The older SASS syntax that is based on indentation, or the newer SCSS syntax, that is compatible with plain CSS. Both methods have their pro’s and cons and a lot of it is based on personal preference. However, I strongly feel that SASS is a better choice and here are my reasons why:
 
 ## 1. It looks cleaner and it is easier to read
 
