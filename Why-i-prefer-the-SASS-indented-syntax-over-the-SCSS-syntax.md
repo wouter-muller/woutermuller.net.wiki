@@ -34,7 +34,7 @@ The SASS syntax is indentation-based just like HAML, so it plays very well with 
 
 ## Example of SASS vs. SCSS
 
-Here are two identical code blocks, one written in SCSS and the other in SASS, so you can easily get a sense of the difference.
+Here are two code snippets that are identical (precompiled), one is written in SCSS and the other in SASS, so you can easily get a sense of the difference.
 
 SCSS:
 ```
