@@ -69,7 +69,7 @@ As you can see, the SCSS version is 12 lines long, whereas the SASS version is j
 
 ## But SCSS is compatible with plain CSS?
 
-Yes, one valid reason to choose for SCSS is that the syntax is compatible with plain CSS. Any CSS is automatically also valid SCSS. So let’s say you find a bit of CSS on a forum, then you can just copy/paste it into your own project without any problems. This is true, but I have never felt this to be a disadvantage cause there are great converters available (for example http://css2sass.herokuapp.com), and it doesn’t happen very often at all that i had to copy/paste CSS from another source into my project. But for people who do this a lot, this may be a dealbreaker. 
+Yes, one valid reason to choose for SCSS is that the syntax is compatible with plain CSS. Any valid CSS is automatically also valid SCSS. So let’s say you find a bit of CSS on a forum, then you can just copy/paste it into your own project without any problems. This is true, but I have never felt this to be a disadvantage cause there are great converters available (for example http://css2sass.herokuapp.com), and it doesn’t happen very often at all anymore that i have to copy/paste CSS from another source into my project. But for people who do this a lot, this may be a deal breaker. 
 
 ## TL;DR
 
