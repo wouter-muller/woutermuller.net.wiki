@@ -1,17 +1,8 @@
 # CODING STANDARDS
-```
-.foo {
-  display: block;
-  overflow: hidden;
 
-  .nested-foo {
-    width: 100%;
-  }
-}
-```
 CSS
 
-### Two spaces indentation
+### Two spaces indentation (no tabs)
 
 Good
 ```
@@ -62,14 +53,27 @@ Bad
 }
 ```
 ### Closing brace on its own line
-
+Good
+```
+.foo {
+  display: block; 
+}
+```
 Bad
 ```
 .foo {
   display: block; }
 ```
 ### Final closing brace always followed by an empty line
+Good
+```
+.foo {
+  display: block;
+}
 
+.bar { 
+}
+```
 Bad
 ```
 .foo {
